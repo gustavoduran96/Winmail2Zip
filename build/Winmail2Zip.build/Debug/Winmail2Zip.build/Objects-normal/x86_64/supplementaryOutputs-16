@@ -1,0 +1,23 @@
+{
+  "/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Project.swift" : {
+    "const-values" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/x86_64/Project.swiftconstvalues",
+    "dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/x86_64/Project.d",
+    "diagnostics" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/x86_64/Project.dia",
+    "object" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/x86_64/Project.o",
+    "swift-dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/x86_64/Project.swiftdeps"
+  },
+  "/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Winmail2ZipApp.swift" : {
+    "const-values" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/x86_64/Winmail2ZipApp.swiftconstvalues",
+    "dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/x86_64/Winmail2ZipApp.d",
+    "diagnostics" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/x86_64/Winmail2ZipApp.dia",
+    "object" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/x86_64/Winmail2ZipApp.o",
+    "swift-dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/x86_64/Winmail2ZipApp.swiftdeps"
+  },
+  "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/x86_64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/x86_64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/x86_64/GeneratedAssetSymbols.dia",
+    "object" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/x86_64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/x86_64/GeneratedAssetSymbols.swiftdeps"
+  }
+}

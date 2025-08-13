@@ -1,0 +1,23 @@
+{
+  "/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Services/FileManagerService.swift" : {
+    "const-values" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/x86_64/FileManagerService.swiftconstvalues",
+    "dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/x86_64/FileManagerService.d",
+    "diagnostics" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/x86_64/FileManagerService.dia",
+    "object" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/x86_64/FileManagerService.o",
+    "swift-dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/x86_64/FileManagerService.swiftdeps"
+  },
+  "/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Services/LocalizationService.swift" : {
+    "const-values" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/x86_64/LocalizationService.swiftconstvalues",
+    "dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/x86_64/LocalizationService.d",
+    "diagnostics" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/x86_64/LocalizationService.dia",
+    "object" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/x86_64/LocalizationService.o",
+    "swift-dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/x86_64/LocalizationService.swiftdeps"
+  },
+  "/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Services/NetworkService.swift" : {
+    "const-values" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/x86_64/NetworkService.swiftconstvalues",
+    "dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/x86_64/NetworkService.d",
+    "diagnostics" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/x86_64/NetworkService.dia",
+    "object" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/x86_64/NetworkService.o",
+    "swift-dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/x86_64/NetworkService.swiftdeps"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Models/ConversionResult.swift" : {
+    "const-values" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/x86_64/ConversionResult.swiftconstvalues",
+    "dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/x86_64/ConversionResult.d",
+    "diagnostics" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/x86_64/ConversionResult.dia",
+    "object" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/x86_64/ConversionResult.o",
+    "swift-dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/x86_64/ConversionResult.swiftdeps"
+  },
+  "/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Models/ConversionStatus.swift" : {
+    "const-values" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/x86_64/ConversionStatus.swiftconstvalues",
+    "dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/x86_64/ConversionStatus.d",
+    "diagnostics" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/x86_64/ConversionStatus.dia",
+    "object" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/x86_64/ConversionStatus.o",
+    "swift-dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/x86_64/ConversionStatus.swiftdeps"
+  },
+  "/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Models/FileInfo.swift" : {
+    "const-values" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/x86_64/FileInfo.swiftconstvalues",
+    "dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/x86_64/FileInfo.d",
+    "diagnostics" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/x86_64/FileInfo.dia",
+    "object" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/x86_64/FileInfo.o",
+    "swift-dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/x86_64/FileInfo.swiftdeps"
+  }
+}

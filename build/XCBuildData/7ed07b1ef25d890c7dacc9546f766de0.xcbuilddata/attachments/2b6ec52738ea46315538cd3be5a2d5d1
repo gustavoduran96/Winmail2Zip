@@ -1,0 +1,239 @@
+{
+  "" : {
+    "diagnostics" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/Winmail2Zip-primary.dia",
+    "emit-module-dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/Winmail2Zip-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/Winmail2Zip-primary-emit-module.dia",
+    "pch" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/Winmail2Zip-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/Winmail2Zip-primary.swiftdeps"
+  },
+  "/Users/gorlandodb/Winmail2Zip/Winmail2Zip/ContentView.swift" : {
+    "const-values" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/ContentView.swiftconstvalues",
+    "dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/ContentView.d",
+    "diagnostics" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/ContentView.dia",
+    "index-unit-output-path" : "/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/ContentView.o",
+    "llvm-bc" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/ContentView.bc",
+    "object" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/ContentView.o",
+    "swift-dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/ContentView.swiftdeps",
+    "swiftmodule" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/ContentView~partial.swiftmodule"
+  },
+  "/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Models/ConversionResult.swift" : {
+    "const-values" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/ConversionResult.swiftconstvalues",
+    "dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/ConversionResult.d",
+    "diagnostics" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/ConversionResult.dia",
+    "index-unit-output-path" : "/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/ConversionResult.o",
+    "llvm-bc" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/ConversionResult.bc",
+    "object" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/ConversionResult.o",
+    "swift-dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/ConversionResult.swiftdeps",
+    "swiftmodule" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/ConversionResult~partial.swiftmodule"
+  },
+  "/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Models/ConversionStatus.swift" : {
+    "const-values" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/ConversionStatus.swiftconstvalues",
+    "dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/ConversionStatus.d",
+    "diagnostics" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/ConversionStatus.dia",
+    "index-unit-output-path" : "/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/ConversionStatus.o",
+    "llvm-bc" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/ConversionStatus.bc",
+    "object" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/ConversionStatus.o",
+    "swift-dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/ConversionStatus.swiftdeps",
+    "swiftmodule" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/ConversionStatus~partial.swiftmodule"
+  },
+  "/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Models/FileInfo.swift" : {
+    "const-values" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/FileInfo.swiftconstvalues",
+    "dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/FileInfo.d",
+    "diagnostics" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/FileInfo.dia",
+    "index-unit-output-path" : "/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/FileInfo.o",
+    "llvm-bc" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/FileInfo.bc",
+    "object" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/FileInfo.o",
+    "swift-dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/FileInfo.swiftdeps",
+    "swiftmodule" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/FileInfo~partial.swiftmodule"
+  },
+  "/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Services/FileManagerService.swift" : {
+    "const-values" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/FileManagerService.swiftconstvalues",
+    "dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/FileManagerService.d",
+    "diagnostics" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/FileManagerService.dia",
+    "index-unit-output-path" : "/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/FileManagerService.o",
+    "llvm-bc" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/FileManagerService.bc",
+    "object" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/FileManagerService.o",
+    "swift-dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/FileManagerService.swiftdeps",
+    "swiftmodule" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/FileManagerService~partial.swiftmodule"
+  },
+  "/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Services/LocalizationService.swift" : {
+    "const-values" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/LocalizationService.swiftconstvalues",
+    "dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/LocalizationService.d",
+    "diagnostics" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/LocalizationService.dia",
+    "index-unit-output-path" : "/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/LocalizationService.o",
+    "llvm-bc" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/LocalizationService.bc",
+    "object" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/LocalizationService.o",
+    "swift-dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/LocalizationService.swiftdeps",
+    "swiftmodule" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/LocalizationService~partial.swiftmodule"
+  },
+  "/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Services/NetworkService.swift" : {
+    "const-values" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/NetworkService.swiftconstvalues",
+    "dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/NetworkService.d",
+    "diagnostics" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/NetworkService.dia",
+    "index-unit-output-path" : "/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/NetworkService.o",
+    "llvm-bc" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/NetworkService.bc",
+    "object" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/NetworkService.o",
+    "swift-dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/NetworkService.swiftdeps",
+    "swiftmodule" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/NetworkService~partial.swiftmodule"
+  },
+  "/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Utils/AppConstants.swift" : {
+    "const-values" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/AppConstants.swiftconstvalues",
+    "dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/AppConstants.d",
+    "diagnostics" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/AppConstants.dia",
+    "index-unit-output-path" : "/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/AppConstants.o",
+    "llvm-bc" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/AppConstants.bc",
+    "object" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/AppConstants.o",
+    "swift-dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/AppConstants.swiftdeps",
+    "swiftmodule" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/AppConstants~partial.swiftmodule"
+  },
+  "/Users/gorlandodb/Winmail2Zip/Winmail2Zip/ViewModels/MainViewModel.swift" : {
+    "const-values" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/MainViewModel.swiftconstvalues",
+    "dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/MainViewModel.d",
+    "diagnostics" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/MainViewModel.dia",
+    "index-unit-output-path" : "/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/MainViewModel.o",
+    "llvm-bc" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/MainViewModel.bc",
+    "object" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/MainViewModel.o",
+    "swift-dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/MainViewModel.swiftdeps",
+    "swiftmodule" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/MainViewModel~partial.swiftmodule"
+  },
+  "/Users/gorlandodb/Winmail2Zip/Winmail2Zip/ViewModels/SettingsViewModel.swift" : {
+    "const-values" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/SettingsViewModel.swiftconstvalues",
+    "dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/SettingsViewModel.d",
+    "diagnostics" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/SettingsViewModel.dia",
+    "index-unit-output-path" : "/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/SettingsViewModel.o",
+    "llvm-bc" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/SettingsViewModel.bc",
+    "object" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/SettingsViewModel.o",
+    "swift-dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/SettingsViewModel.swiftdeps",
+    "swiftmodule" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/SettingsViewModel~partial.swiftmodule"
+  },
+  "/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Help/HelpView.swift" : {
+    "const-values" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/HelpView.swiftconstvalues",
+    "dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/HelpView.d",
+    "diagnostics" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/HelpView.dia",
+    "index-unit-output-path" : "/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/HelpView.o",
+    "llvm-bc" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/HelpView.bc",
+    "object" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/HelpView.o",
+    "swift-dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/HelpView.swiftdeps",
+    "swiftmodule" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/HelpView~partial.swiftmodule"
+  },
+  "/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Main/MainView-iOS.swift" : {
+    "const-values" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/MainView-iOS.swiftconstvalues",
+    "dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/MainView-iOS.d",
+    "diagnostics" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/MainView-iOS.dia",
+    "index-unit-output-path" : "/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/MainView-iOS.o",
+    "llvm-bc" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/MainView-iOS.bc",
+    "object" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/MainView-iOS.o",
+    "swift-dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/MainView-iOS.swiftdeps",
+    "swiftmodule" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/MainView-iOS~partial.swiftmodule"
+  },
+  "/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Main/MainView-iPadOS.swift" : {
+    "const-values" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/MainView-iPadOS.swiftconstvalues",
+    "dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/MainView-iPadOS.d",
+    "diagnostics" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/MainView-iPadOS.dia",
+    "index-unit-output-path" : "/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/MainView-iPadOS.o",
+    "llvm-bc" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/MainView-iPadOS.bc",
+    "object" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/MainView-iPadOS.o",
+    "swift-dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/MainView-iPadOS.swiftdeps",
+    "swiftmodule" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/MainView-iPadOS~partial.swiftmodule"
+  },
+  "/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Main/MainView-macOS.swift" : {
+    "const-values" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/MainView-macOS.swiftconstvalues",
+    "dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/MainView-macOS.d",
+    "diagnostics" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/MainView-macOS.dia",
+    "index-unit-output-path" : "/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/MainView-macOS.o",
+    "llvm-bc" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/MainView-macOS.bc",
+    "object" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/MainView-macOS.o",
+    "swift-dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/MainView-macOS.swiftdeps",
+    "swiftmodule" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/MainView-macOS~partial.swiftmodule"
+  },
+  "/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Main/MainView.swift" : {
+    "const-values" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/MainView.swiftconstvalues",
+    "dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/MainView.d",
+    "diagnostics" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/MainView.dia",
+    "index-unit-output-path" : "/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/MainView.o",
+    "llvm-bc" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/MainView.bc",
+    "object" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/MainView.o",
+    "swift-dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/MainView.swiftdeps",
+    "swiftmodule" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/MainView~partial.swiftmodule"
+  },
+  "/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Privacy/PrivacyView.swift" : {
+    "const-values" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/PrivacyView.swiftconstvalues",
+    "dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/PrivacyView.d",
+    "diagnostics" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/PrivacyView.dia",
+    "index-unit-output-path" : "/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/PrivacyView.o",
+    "llvm-bc" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/PrivacyView.bc",
+    "object" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/PrivacyView.o",
+    "swift-dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/PrivacyView.swiftdeps",
+    "swiftmodule" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/PrivacyView~partial.swiftmodule"
+  },
+  "/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Settings/SettingsView.swift" : {
+    "const-values" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/SettingsView.swiftconstvalues",
+    "dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/SettingsView.d",
+    "diagnostics" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/SettingsView.dia",
+    "index-unit-output-path" : "/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/SettingsView.o",
+    "llvm-bc" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/SettingsView.bc",
+    "object" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/SettingsView.o",
+    "swift-dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/SettingsView.swiftdeps",
+    "swiftmodule" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/SettingsView~partial.swiftmodule"
+  },
+  "/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Shared/CustomButton.swift" : {
+    "const-values" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/CustomButton.swiftconstvalues",
+    "dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/CustomButton.d",
+    "diagnostics" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/CustomButton.dia",
+    "index-unit-output-path" : "/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/CustomButton.o",
+    "llvm-bc" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/CustomButton.bc",
+    "object" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/CustomButton.o",
+    "swift-dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/CustomButton.swiftdeps",
+    "swiftmodule" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/CustomButton~partial.swiftmodule"
+  },
+  "/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Shared/FileDropZone.swift" : {
+    "const-values" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/FileDropZone.swiftconstvalues",
+    "dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/FileDropZone.d",
+    "diagnostics" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/FileDropZone.dia",
+    "index-unit-output-path" : "/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/FileDropZone.o",
+    "llvm-bc" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/FileDropZone.bc",
+    "object" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/FileDropZone.o",
+    "swift-dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/FileDropZone.swiftdeps",
+    "swiftmodule" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/FileDropZone~partial.swiftmodule"
+  },
+  "/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Shared/ProgressBar.swift" : {
+    "const-values" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/ProgressBar.swiftconstvalues",
+    "dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/ProgressBar.d",
+    "diagnostics" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/ProgressBar.dia",
+    "index-unit-output-path" : "/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/ProgressBar.o",
+    "llvm-bc" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/ProgressBar.bc",
+    "object" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/ProgressBar.o",
+    "swift-dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/ProgressBar.swiftdeps",
+    "swiftmodule" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/ProgressBar~partial.swiftmodule"
+  },
+  "/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Shared/StatusIndicator.swift" : {
+    "const-values" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/StatusIndicator.swiftconstvalues",
+    "dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/StatusIndicator.d",
+    "diagnostics" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/StatusIndicator.dia",
+    "index-unit-output-path" : "/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/StatusIndicator.o",
+    "llvm-bc" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/StatusIndicator.bc",
+    "object" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/StatusIndicator.o",
+    "swift-dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/StatusIndicator.swiftdeps",
+    "swiftmodule" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/StatusIndicator~partial.swiftmodule"
+  },
+  "/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Winmail2ZipApp.swift" : {
+    "const-values" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/Winmail2ZipApp.swiftconstvalues",
+    "dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/Winmail2ZipApp.d",
+    "diagnostics" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/Winmail2ZipApp.dia",
+    "index-unit-output-path" : "/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/Winmail2ZipApp.o",
+    "llvm-bc" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/Winmail2ZipApp.bc",
+    "object" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/Winmail2ZipApp.o",
+    "swift-dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/Winmail2ZipApp.swiftdeps",
+    "swiftmodule" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/Winmail2ZipApp~partial.swiftmodule"
+  },
+  "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/GeneratedAssetSymbols~partial.swiftmodule"
+  }
+}

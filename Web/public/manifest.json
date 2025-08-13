@@ -1,0 +1,142 @@
+{
+  "name": "Winmail2ZIP - Free Online winmail.dat to ZIP Converter",
+  "short_name": "Winmail2ZIP",
+  "description": "Convert Microsoft Outlook winmail.dat files to ZIP archives instantly. Free online converter with drag & drop.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#007aff",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["utilities", "productivity", "business", "developer"],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/favicon.ico",
+      "sizes": "16x16 32x32 48x48",
+      "type": "image/x-icon",
+      "purpose": "any"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/og-image.png",
+      "sizes": "1200x630",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Winmail2ZIP Converter Interface"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Convert File",
+      "short_name": "Convert",
+      "description": "Quick access to file conversion",
+      "url": "/",
+      "icons": [
+        {
+          "src": "/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Help",
+      "short_name": "Help",
+      "description": "Get help and FAQ",
+      "url": "/help",
+      "icons": [
+        {
+          "src": "/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Privacy",
+      "short_name": "Privacy",
+      "description": "Privacy and security information",
+      "url": "/privacy",
+      "icons": [
+        {
+          "src": "/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ],
+  "related_applications": [],
+  "prefer_related_applications": false,
+  "edge_side_panel": {
+    "preferred_width": 400
+  },
+  "launch_handler": {
+    "client_mode": "navigate-existing"
+  },
+  "protocol_handlers": [
+    {
+      "protocol": "web+winmail",
+      "url": "/?file=%s"
+    }
+  ],
+  "file_handlers": [
+    {
+      "action": "/",
+      "accept": {
+        "application/octet-stream": [".dat"],
+        "application/x-tnef": [".dat"],
+        "application/vnd.ms-tnef": [".dat"]
+      }
+    }
+  ],
+  "share_target": {
+    "action": "/",
+    "method": "POST",
+    "enctype": "multipart/form-data",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url",
+      "files": [
+        {
+          "name": "file",
+          "accept": [".dat", "application/octet-stream"]
+        }
+      ]
+    }
+  },
+  "permissions": [
+    "notifications",
+    "background-sync"
+  ],
+  "background": {
+    "service_worker": "/sw.js",
+    "type": "module"
+  },
+  "display_override": [
+    "standalone",
+    "minimal-ui",
+    "window-controls-overlay"
+  ],
+  "handle_links": "preferred",
+  "iarc_rating_id": "",
+  "prefer_related_applications": false,
+  "scope_extensions": [
+    {
+      "origin": "https://winmail2zip.com"
+    }
+  ]
+} 

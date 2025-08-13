@@ -1,0 +1,23 @@
+{
+  "/Users/gorlandodb/Winmail2Zip/Winmail2Zip/ContentView.swift" : {
+    "const-values" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/ContentView.swiftconstvalues",
+    "dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/ContentView.d",
+    "diagnostics" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/ContentView.dia",
+    "object" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/ContentView.o",
+    "swift-dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/ContentView.swiftdeps"
+  },
+  "/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Shared/ProgressBar.swift" : {
+    "const-values" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/ProgressBar.swiftconstvalues",
+    "dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/ProgressBar.d",
+    "diagnostics" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/ProgressBar.dia",
+    "object" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/ProgressBar.o",
+    "swift-dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/ProgressBar.swiftdeps"
+  },
+  "/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Shared/StatusIndicator.swift" : {
+    "const-values" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/StatusIndicator.swiftconstvalues",
+    "dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/StatusIndicator.d",
+    "diagnostics" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/StatusIndicator.dia",
+    "object" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/StatusIndicator.o",
+    "swift-dependencies" : "/Users/gorlandodb/Winmail2Zip/build/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/StatusIndicator.swiftdeps"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "source": "/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Main/MainView-iOS.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Error",
+        "location": {
+          "startingColumn": 16,
+          "startingLine": 97
+        }
+      },
+      {
+        "comment": "",
+        "key": "Winmail2Zip",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 64
+        }
+      },
+      {
+        "comment": "",
+        "key": "OK",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 98
+        }
+      },
+      {
+        "comment": "",
+        "key": "Winmail2Zip",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 134
+        }
+      },
+      {
+        "comment": "",
+        "key": "Convierte archivos winmail.dat a ZIP",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 139
+        }
+      },
+      {
+        "comment": "",
+        "key": "Tamaño: %@",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 190
+        }
+      },
+      {
+        "comment": "",
+        "key": "Por favor espera mientras se procesa tu archivo",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 239
+        }
+      },
+      {
+        "comment": "",
+        "key": "Procesando archivo...",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 231
+        }
+      },
+      {
+        "comment": "",
+        "key": "Conversión completada",
+        "location": {
+          "startingColumn": 44,
+          "startingLine": 259
+        }
+      },
+      {
+        "comment": "",
+        "key": "Error en la conversión",
+        "location": {
+          "startingColumn": 71,
+          "startingLine": 259
+        }
+      },
+      {
+        "comment": "",
+        "key": "Tu archivo ZIP está listo para descargar",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 267
+        }
+      },
+      {
+        "comment": "",
+        "key": "Descargar ZIP",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 276
+        }
+      },
+      {
+        "comment": "",
+        "key": "Intentar de nuevo",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 296
+        }
+      }
+    ]
+  },
+  "version": 1
+}

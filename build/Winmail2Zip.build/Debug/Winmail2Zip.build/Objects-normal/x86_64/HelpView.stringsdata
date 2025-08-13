@@ -1,0 +1,72 @@
+{
+  "source": "/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Help/HelpView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Ayuda",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 59
+        }
+      },
+      {
+        "comment": "",
+        "key": "Listo",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 65
+        }
+      },
+      {
+        "comment": "",
+        "key": "¿Necesitas ayuda?",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 80
+        }
+      },
+      {
+        "comment": "",
+        "key": "Aquí encontrarás toda la información que necesitas para usar Winmail2Zip",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 84
+        }
+      },
+      {
+        "comment": "",
+        "key": "Limitaciones:",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 167
+        }
+      },
+      {
+        "comment": "",
+        "key": "• Tamaño máximo: 100 MB",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 171
+        }
+      },
+      {
+        "comment": "",
+        "key": "• Solo archivos .dat válidos",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 172
+        }
+      },
+      {
+        "comment": "",
+        "key": "• Requiere conexión a internet",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 173
+        }
+      }
+    ]
+  },
+  "version": 1
+}
