@@ -6,27 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
-/* Begin PBXContainerItemProxy section */
-		8FFF0A1B2E4B6253002EE41B /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 8FFF0A032E4B6251002EE41B /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 8FFF0A0A2E4B6251002EE41B;
-			remoteInfo = Winmail2Zip;
-		};
-		8FFF0A252E4B6253002EE41B /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 8FFF0A032E4B6251002EE41B /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 8FFF0A0A2E4B6251002EE41B;
-			remoteInfo = Winmail2Zip;
-		};
-/* End PBXContainerItemProxy section */
+/* Begin PBXBuildFile section */
+		8F39D1B92E4C8B390094B840 /* TNEFSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 8F39D1B82E4C8B390094B840 /* TNEFSwift */; };
+		8F39D1BB2E4C8B390094B840 /* TNEFSwiftDemo in Frameworks */ = {isa = PBXBuildFile; productRef = 8F39D1BA2E4C8B390094B840 /* TNEFSwiftDemo */; };
+/* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		8FFF0A0B2E4B6251002EE41B /* Winmail2Zip.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Winmail2Zip.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		8FFF0A1A2E4B6253002EE41B /* Winmail2ZipTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Winmail2ZipTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		8FFF0A242E4B6253002EE41B /* Winmail2ZipUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Winmail2ZipUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -48,16 +34,6 @@
 			path = Winmail2Zip;
 			sourceTree = "<group>";
 		};
-		8FFF0A1D2E4B6253002EE41B /* Winmail2ZipTests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = Winmail2ZipTests;
-			sourceTree = "<group>";
-		};
-		8FFF0A272E4B6253002EE41B /* Winmail2ZipUITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = Winmail2ZipUITests;
-			sourceTree = "<group>";
-		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -65,20 +41,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		8FFF0A172E4B6253002EE41B /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		8FFF0A212E4B6253002EE41B /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
+				8F39D1BB2E4C8B390094B840 /* TNEFSwiftDemo in Frameworks */,
+				8F39D1B92E4C8B390094B840 /* TNEFSwift in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -89,8 +53,6 @@
 			isa = PBXGroup;
 			children = (
 				8FFF0A0D2E4B6251002EE41B /* Winmail2Zip */,
-				8FFF0A1D2E4B6253002EE41B /* Winmail2ZipTests */,
-				8FFF0A272E4B6253002EE41B /* Winmail2ZipUITests */,
 				8FFF0A0C2E4B6251002EE41B /* Products */,
 			);
 			sourceTree = "<group>";
@@ -99,8 +61,6 @@
 			isa = PBXGroup;
 			children = (
 				8FFF0A0B2E4B6251002EE41B /* Winmail2Zip.app */,
-				8FFF0A1A2E4B6253002EE41B /* Winmail2ZipTests.xctest */,
-				8FFF0A242E4B6253002EE41B /* Winmail2ZipUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -125,56 +85,12 @@
 			);
 			name = Winmail2Zip;
 			packageProductDependencies = (
+				8F39D1B82E4C8B390094B840 /* TNEFSwift */,
+				8F39D1BA2E4C8B390094B840 /* TNEFSwiftDemo */,
 			);
 			productName = Winmail2Zip;
 			productReference = 8FFF0A0B2E4B6251002EE41B /* Winmail2Zip.app */;
 			productType = "com.apple.product-type.application";
-		};
-		8FFF0A192E4B6253002EE41B /* Winmail2ZipTests */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 8FFF0A312E4B6253002EE41B /* Build configuration list for PBXNativeTarget "Winmail2ZipTests" */;
-			buildPhases = (
-				8FFF0A162E4B6253002EE41B /* Sources */,
-				8FFF0A172E4B6253002EE41B /* Frameworks */,
-				8FFF0A182E4B6253002EE41B /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				8FFF0A1C2E4B6253002EE41B /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				8FFF0A1D2E4B6253002EE41B /* Winmail2ZipTests */,
-			);
-			name = Winmail2ZipTests;
-			packageProductDependencies = (
-			);
-			productName = Winmail2ZipTests;
-			productReference = 8FFF0A1A2E4B6253002EE41B /* Winmail2ZipTests.xctest */;
-			productType = "com.apple.product-type.bundle.unit-test";
-		};
-		8FFF0A232E4B6253002EE41B /* Winmail2ZipUITests */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 8FFF0A342E4B6253002EE41B /* Build configuration list for PBXNativeTarget "Winmail2ZipUITests" */;
-			buildPhases = (
-				8FFF0A202E4B6253002EE41B /* Sources */,
-				8FFF0A212E4B6253002EE41B /* Frameworks */,
-				8FFF0A222E4B6253002EE41B /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				8FFF0A262E4B6253002EE41B /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				8FFF0A272E4B6253002EE41B /* Winmail2ZipUITests */,
-			);
-			name = Winmail2ZipUITests;
-			packageProductDependencies = (
-			);
-			productName = Winmail2ZipUITests;
-			productReference = 8FFF0A242E4B6253002EE41B /* Winmail2ZipUITests.xctest */;
-			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
 
@@ -189,14 +105,6 @@
 					8FFF0A0A2E4B6251002EE41B = {
 						CreatedOnToolsVersion = 26.0;
 					};
-					8FFF0A192E4B6253002EE41B = {
-						CreatedOnToolsVersion = 26.0;
-						TestTargetID = 8FFF0A0A2E4B6251002EE41B;
-					};
-					8FFF0A232E4B6253002EE41B = {
-						CreatedOnToolsVersion = 26.0;
-						TestTargetID = 8FFF0A0A2E4B6251002EE41B;
-					};
 				};
 			};
 			buildConfigurationList = 8FFF0A062E4B6251002EE41B /* Build configuration list for PBXProject "Winmail2Zip" */;
@@ -205,37 +113,25 @@
 			knownRegions = (
 				en,
 				Base,
+				es,
 			);
 			mainGroup = 8FFF0A022E4B6251002EE41B;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				8F39D1B72E4C8B390094B840 /* XCRemoteSwiftPackageReference "tnef-swift" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 8FFF0A0C2E4B6251002EE41B /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				8FFF0A0A2E4B6251002EE41B /* Winmail2Zip */,
-				8FFF0A192E4B6253002EE41B /* Winmail2ZipTests */,
-				8FFF0A232E4B6253002EE41B /* Winmail2ZipUITests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		8FFF0A092E4B6251002EE41B /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		8FFF0A182E4B6253002EE41B /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		8FFF0A222E4B6253002EE41B /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -252,34 +148,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		8FFF0A162E4B6253002EE41B /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		8FFF0A202E4B6253002EE41B /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 /* End PBXSourcesBuildPhase section */
-
-/* Begin PBXTargetDependency section */
-		8FFF0A1C2E4B6253002EE41B /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = 8FFF0A0A2E4B6251002EE41B /* Winmail2Zip */;
-			targetProxy = 8FFF0A1B2E4B6253002EE41B /* PBXContainerItemProxy */;
-		};
-		8FFF0A262E4B6253002EE41B /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = 8FFF0A0A2E4B6251002EE41B /* Winmail2Zip */;
-			targetProxy = 8FFF0A252E4B6253002EE41B /* PBXContainerItemProxy */;
-		};
-/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		8FFF0A2C2E4B6253002EE41B /* Debug */ = {
@@ -403,6 +272,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = AHB48DA5AL;
@@ -412,6 +282,8 @@
 				ENABLE_USER_SELECTED_FILES = NO;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Winmail2Zip/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Winmail2Zip;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -422,7 +294,7 @@
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 26.0;
@@ -432,13 +304,14 @@
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = auto;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TARGETED_DEVICE_FAMILY = "1,2";
 				XROS_DEPLOYMENT_TARGET = 26.0;
 			};
 			name = Debug;
@@ -448,6 +321,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = AHB48DA5AL;
@@ -457,6 +331,8 @@
 				ENABLE_USER_SELECTED_FILES = NO;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Winmail2Zip/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Winmail2Zip;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -467,7 +343,7 @@
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 26.0;
@@ -477,115 +353,14 @@
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = auto;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
-				XROS_DEPLOYMENT_TARGET = 26.0;
-			};
-			name = Release;
-		};
-		8FFF0A322E4B6253002EE41B /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = AHB48DA5AL;
-				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
-				MACOSX_DEPLOYMENT_TARGET = 26.0;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = ServiciosCreativos.Winmail2ZipTests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = auto;
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Winmail2Zip.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Winmail2Zip";
-				XROS_DEPLOYMENT_TARGET = 26.0;
-			};
-			name = Debug;
-		};
-		8FFF0A332E4B6253002EE41B /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = AHB48DA5AL;
-				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
-				MACOSX_DEPLOYMENT_TARGET = 26.0;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = ServiciosCreativos.Winmail2ZipTests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = auto;
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Winmail2Zip.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Winmail2Zip";
-				XROS_DEPLOYMENT_TARGET = 26.0;
-			};
-			name = Release;
-		};
-		8FFF0A352E4B6253002EE41B /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = AHB48DA5AL;
-				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
-				MACOSX_DEPLOYMENT_TARGET = 26.0;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = ServiciosCreativos.Winmail2ZipUITests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = auto;
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
-				TEST_TARGET_NAME = Winmail2Zip;
-				XROS_DEPLOYMENT_TARGET = 26.0;
-			};
-			name = Debug;
-		};
-		8FFF0A362E4B6253002EE41B /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = AHB48DA5AL;
-				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
-				MACOSX_DEPLOYMENT_TARGET = 26.0;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = ServiciosCreativos.Winmail2ZipUITests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = auto;
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
-				TEST_TARGET_NAME = Winmail2Zip;
+				TARGETED_DEVICE_FAMILY = "1,2";
 				XROS_DEPLOYMENT_TARGET = 26.0;
 			};
 			name = Release;
@@ -611,25 +386,31 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		8FFF0A312E4B6253002EE41B /* Build configuration list for PBXNativeTarget "Winmail2ZipTests" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				8FFF0A322E4B6253002EE41B /* Debug */,
-				8FFF0A332E4B6253002EE41B /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		8FFF0A342E4B6253002EE41B /* Build configuration list for PBXNativeTarget "Winmail2ZipUITests" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				8FFF0A352E4B6253002EE41B /* Debug */,
-				8FFF0A362E4B6253002EE41B /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		8F39D1B72E4C8B390094B840 /* XCRemoteSwiftPackageReference "tnef-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/gustavoduran96/tnef-swift";
+			requirement = {
+				branch = main;
+				kind = branch;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		8F39D1B82E4C8B390094B840 /* TNEFSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8F39D1B72E4C8B390094B840 /* XCRemoteSwiftPackageReference "tnef-swift" */;
+			productName = TNEFSwift;
+		};
+		8F39D1BA2E4C8B390094B840 /* TNEFSwiftDemo */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8F39D1B72E4C8B390094B840 /* XCRemoteSwiftPackageReference "tnef-swift" */;
+			productName = TNEFSwiftDemo;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 8FFF0A032E4B6251002EE41B /* Project object */;
 }

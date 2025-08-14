@@ -1,0 +1,24 @@
+{
+  "originHash" : "ffba03063e42da488c46fa323e010fa32d1a326850008eaf28548a1f05ba24c1",
+  "pins" : [
+    {
+      "identity" : "tnef-swift",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/gustavoduran96/tnef-swift",
+      "state" : {
+        "branch" : "main",
+        "revision" : "f2d09e595758df9819322be35a96f3bbb86245ff"
+      }
+    },
+    {
+      "identity" : "zipfoundation",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/weichsel/ZIPFoundation.git",
+      "state" : {
+        "revision" : "02b6abe5f6eef7e3cbd5f247c5cc24e246efcfe0",
+        "version" : "0.9.19"
+      }
+    }
+  ],
+  "version" : 3
+}

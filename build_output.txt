@@ -1,0 +1,380 @@
+Command line invocation:
+    /Applications/Xcode-beta.app/Contents/Developer/usr/bin/xcodebuild -project Winmail2Zip.xcodeproj -scheme Winmail2Zip -configuration Debug build
+
+Resolve Package Graph
+
+
+Resolved source packages:
+  TNEFSwift: https://github.com/gustavoduran96/tnef-swift @ main (f2d09e5)
+  ZIPFoundation: https://github.com/weichsel/ZIPFoundation.git @ 0.9.19
+
+2025-08-13 08:02:53.266 xcodebuild[53623:2361460] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:macOS, arch:arm64, id:00008112-001548643403401E, name:My Mac }
+{ platform:macOS, arch:x86_64, id:00008112-001548643403401E, name:My Mac }
+{ platform:iOS, id:dvtdevice-DVTiPhonePlaceholder-iphoneos:placeholder, name:Any iOS Device }
+{ platform:iOS Simulator, id:dvtdevice-DVTiOSDeviceSimulatorPlaceholder-iphonesimulator:placeholder, name:Any iOS Simulator Device }
+{ platform:macOS, name:Any Mac }
+{ platform:iOS Simulator, arch:arm64, id:235EE57D-7A03-43C3-A95D-849B1DC7E342, OS:26.0, name:iPad mini (5th generation) }
+{ platform:iOS Simulator, arch:x86_64, id:235EE57D-7A03-43C3-A95D-849B1DC7E342, OS:26.0, name:iPad mini (5th generation) }
+{ platform:iOS Simulator, arch:arm64, id:51F5948B-233E-49AE-BA90-2D73150847B8, OS:26.0, name:iPhone SE (3rd generation) }
+{ platform:iOS Simulator, arch:x86_64, id:51F5948B-233E-49AE-BA90-2D73150847B8, OS:26.0, name:iPhone SE (3rd generation) }
+{ platform:iOS, arch:arm64, id:00008140-001054C20230801C, name:iPhone 16 de Durán }
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (7 targets)
+    Target 'Winmail2Zip' in project 'Winmail2Zip'
+        ➜ Explicit dependency on target 'TNEFSwiftDemo' in project 'TNEFSwift'
+        ➜ Explicit dependency on target 'TNEFSwift' in project 'TNEFSwift'
+    Target 'TNEFSwift' in project 'TNEFSwift'
+        ➜ Explicit dependency on target 'TNEFSwift' in project 'TNEFSwift'
+        ➜ Explicit dependency on target 'ZIPFoundation' in project 'ZIPFoundation'
+    Target 'TNEFSwiftDemo' in project 'TNEFSwift'
+        ➜ Explicit dependency on target 'TNEFSwift' in project 'TNEFSwift'
+        ➜ Explicit dependency on target 'ZIPFoundation' in project 'ZIPFoundation'
+    Target 'TNEFSwift' in project 'TNEFSwift'
+        ➜ Explicit dependency on target 'ZIPFoundation' in project 'ZIPFoundation'
+    Target 'ZIPFoundation' in project 'ZIPFoundation'
+        ➜ Explicit dependency on target 'ZIPFoundation' in project 'ZIPFoundation'
+        ➜ Explicit dependency on target 'ZIPFoundation_ZIPFoundation' in project 'ZIPFoundation'
+    Target 'ZIPFoundation' in project 'ZIPFoundation'
+        ➜ Explicit dependency on target 'ZIPFoundation_ZIPFoundation' in project 'ZIPFoundation'
+    Target 'ZIPFoundation_ZIPFoundation' in project 'ZIPFoundation' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode-beta.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode-beta.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+ExecuteExternalTool /Applications/Xcode-beta.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode-beta.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+Build description signature: e1e6fc6d478a836724a3d8f611e99d6c
+Build description path: /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Intermediates.noindex/XCBuildData/e1e6fc6d478a836724a3d8f611e99d6c.xcbuilddata
+ClangStatCache /Applications/Xcode-beta.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.sdk /Users/gorlandodb/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/macosx26.0-25A5327f-5d9328ff1a6613a11d359de947506b52.sdkstatcache
+    cd /Users/gorlandodb/Winmail2Zip/Winmail2Zip.xcodeproj
+    /Applications/Xcode-beta.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.sdk -o /Users/gorlandodb/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/macosx26.0-25A5327f-5d9328ff1a6613a11d359de947506b52.sdkstatcache
+
+ProcessInfoPlistFile /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Products/Debug/ZIPFoundation_ZIPFoundation.bundle/Contents/Info.plist /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Intermediates.noindex/ZIPFoundation.build/Debug/ZIPFoundation_ZIPFoundation.build/empty-ZIPFoundation_ZIPFoundation.plist (in target 'ZIPFoundation_ZIPFoundation' from project 'ZIPFoundation')
+    cd /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/SourcePackages/checkouts/ZIPFoundation
+    builtin-infoPlistUtility /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Intermediates.noindex/ZIPFoundation.build/Debug/ZIPFoundation_ZIPFoundation.build/empty-ZIPFoundation_ZIPFoundation.plist -producttype com.apple.product-type.bundle -expandbuildsettings -platform macosx -o /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Products/Debug/ZIPFoundation_ZIPFoundation.bundle/Contents/Info.plist
+
+ProcessInfoPlistFile /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Products/Debug/PackageFrameworks/ZIPFoundation_-14A6248D789D2CE9_PackageProduct.framework/Versions/A/Resources/Info.plist /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Intermediates.noindex/ZIPFoundation.build/Debug/ZIPFoundation\ product.build/empty-ZIPFoundation_-14A6248D789D2CE9_PackageProduct.plist (in target 'ZIPFoundation' from project 'ZIPFoundation')
+    cd /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/SourcePackages/checkouts/ZIPFoundation
+    builtin-infoPlistUtility /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Intermediates.noindex/ZIPFoundation.build/Debug/ZIPFoundation\ product.build/empty-ZIPFoundation_-14A6248D789D2CE9_PackageProduct.plist -producttype com.apple.product-type.framework -expandbuildsettings -platform macosx -o /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Products/Debug/PackageFrameworks/ZIPFoundation_-14A6248D789D2CE9_PackageProduct.framework/Versions/A/Resources/Info.plist
+
+SwiftDriver Winmail2Zip normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Winmail2Zip' from project 'Winmail2Zip')
+    cd /Users/gorlandodb/Winmail2Zip
+    builtin-SwiftDriver -- /Applications/Xcode-beta.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Winmail2Zip -Onone -enforce-exclusivity\=checked @/Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Intermediates.noindex/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/Winmail2Zip.SwiftFileList -DDEBUG -default-isolation\=MainActor -enable-bare-slash-regex -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.sdk -target arm64-apple-macos26.0 -g -module-cache-path /Users/gorlandodb/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -profile-coverage-mapping -profile-generate -enable-testing -index-store-path /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Products/Debug -F /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Products/Debug/PackageFrameworks -F /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Products/Debug/PackageFrameworks -F /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Products/Debug -emit-localized-strings -emit-localized-strings-path /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Intermediates.noindex/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64 -c -j8 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/gorlandodb/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/macosx26.0-25A5327f-5d9328ff1a6613a11d359de947506b52.sdkstatcache -output-file-map /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Intermediates.noindex/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/Winmail2Zip-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/gorlandodb/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -sdk-module-cache-path /Users/gorlandodb/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Intermediates.noindex/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/Winmail2Zip.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/gorlandodb/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Intermediates.noindex/Winmail2Zip.build/Debug/Winmail2Zip.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Intermediates.noindex/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/Winmail2Zip_const_extract_protocols.json -Xcc -iquote -Xcc /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Intermediates.noindex/Winmail2Zip.build/Debug/Winmail2Zip.build/Winmail2Zip-generated-files.hmap -Xcc -I/Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Intermediates.noindex/Winmail2Zip.build/Debug/Winmail2Zip.build/Winmail2Zip-own-target-headers.hmap -Xcc -I/Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Intermediates.noindex/Winmail2Zip.build/Debug/Winmail2Zip.build/Winmail2Zip-all-non-framework-target-headers.hmap -Xcc -ivfsoverlay -Xcc /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Intermediates.noindex/Winmail2Zip.build/Debug/Winmail2Zip-b6132a4f81ffe5b98e83327f89ccb5b3-VFS/all-product-headers.yaml -Xcc -iquote -Xcc /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Intermediates.noindex/Winmail2Zip.build/Debug/Winmail2Zip.build/Winmail2Zip-project-headers.hmap -Xcc -I/Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Products/Debug/include -Xcc -I/Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Intermediates.noindex/Winmail2Zip.build/Debug/Winmail2Zip.build/DerivedSources-normal/arm64 -Xcc -I/Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Intermediates.noindex/Winmail2Zip.build/Debug/Winmail2Zip.build/DerivedSources/arm64 -Xcc -I/Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Intermediates.noindex/Winmail2Zip.build/Debug/Winmail2Zip.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Intermediates.noindex/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/Winmail2Zip-Swift.h -working-directory /Users/gorlandodb/Winmail2Zip -experimental-emit-module-separately -disable-cmo
+
+ProcessInfoPlistFile /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Products/Debug/PackageFrameworks/TNEFSwift.framework/Versions/A/Resources/Info.plist /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Intermediates.noindex/TNEFSwift.build/Debug/TNEFSwift.build/empty-TNEFSwift.plist (in target 'TNEFSwift' from project 'TNEFSwift')
+    cd /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/SourcePackages/checkouts/tnef-swift
+    builtin-infoPlistUtility /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Intermediates.noindex/TNEFSwift.build/Debug/TNEFSwift.build/empty-TNEFSwift.plist -producttype com.apple.product-type.framework -expandbuildsettings -platform macosx -o /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Products/Debug/PackageFrameworks/TNEFSwift.framework/Versions/A/Resources/Info.plist
+
+ProcessInfoPlistFile /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Products/Debug/Winmail2Zip.app/Contents/Info.plist /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Info.plist (in target 'Winmail2Zip' from project 'Winmail2Zip')
+    cd /Users/gorlandodb/Winmail2Zip
+    builtin-infoPlistUtility /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Info.plist -producttype com.apple.product-type.application -genpkginfo /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Products/Debug/Winmail2Zip.app/Contents/PkgInfo -expandbuildsettings -platform macosx -additionalcontentfile /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Intermediates.noindex/Winmail2Zip.build/Debug/Winmail2Zip.build/assetcatalog_generated_info.plist -scanforprivacyfile /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Products/Debug/Winmail2Zip.app/Contents/Frameworks/TNEFSwift.framework -scanforprivacyfile /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Products/Debug/Winmail2Zip.app/Contents/Frameworks/ZIPFoundation_-14A6248D789D2CE9_PackageProduct.framework -scanforprivacyfile /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Products/Debug/Winmail2Zip.app/Contents/Resources/ZIPFoundation_ZIPFoundation.bundle -o /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Products/Debug/Winmail2Zip.app/Contents/Info.plist
+removing entry for "LSRequiresIPhoneOS" - not supported on macOS
+
+SwiftCompile normal arm64 Compiling\ SettingsView-macOS.swift,\ ConversionService.swift,\ FileManagerService.swift,\ FileService.swift,\ HybridConversionService.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/macOS/Views/SettingsView-macOS.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Services/ConversionService.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Services/FileManagerService.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Services/FileService.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Services/HybridConversionService.swift (in target 'Winmail2Zip' from project 'Winmail2Zip')
+
+SwiftCompile normal arm64 /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/macOS/Views/SettingsView-macOS.swift (in target 'Winmail2Zip' from project 'Winmail2Zip')
+    cd /Users/gorlandodb/Winmail2Zip
+    
+
+SwiftCompile normal arm64 /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Services/ConversionService.swift (in target 'Winmail2Zip' from project 'Winmail2Zip')
+    cd /Users/gorlandodb/Winmail2Zip
+    
+
+SwiftCompile normal arm64 /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Services/FileManagerService.swift (in target 'Winmail2Zip' from project 'Winmail2Zip')
+    cd /Users/gorlandodb/Winmail2Zip
+    
+
+SwiftCompile normal arm64 /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Services/FileService.swift (in target 'Winmail2Zip' from project 'Winmail2Zip')
+    cd /Users/gorlandodb/Winmail2Zip
+    
+
+SwiftCompile normal arm64 /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Services/HybridConversionService.swift (in target 'Winmail2Zip' from project 'Winmail2Zip')
+    cd /Users/gorlandodb/Winmail2Zip
+    
+
+SwiftCompile normal arm64 Compiling\ StatusIndicator.swift,\ SystemStatusView.swift,\ ThemeToggleView.swift,\ GeneratedAssetSymbols.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Shared/StatusIndicator.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Shared/SystemStatusView.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Shared/ThemeToggleView.swift /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Intermediates.noindex/Winmail2Zip.build/Debug/Winmail2Zip.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'Winmail2Zip' from project 'Winmail2Zip')
+
+SwiftCompile normal arm64 /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Shared/StatusIndicator.swift (in target 'Winmail2Zip' from project 'Winmail2Zip')
+    cd /Users/gorlandodb/Winmail2Zip
+    
+
+SwiftCompile normal arm64 /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Shared/SystemStatusView.swift (in target 'Winmail2Zip' from project 'Winmail2Zip')
+    cd /Users/gorlandodb/Winmail2Zip
+    
+
+SwiftCompile normal arm64 /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Shared/ThemeToggleView.swift (in target 'Winmail2Zip' from project 'Winmail2Zip')
+    cd /Users/gorlandodb/Winmail2Zip
+    
+
+SwiftCompile normal arm64 /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Intermediates.noindex/Winmail2Zip.build/Debug/Winmail2Zip.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'Winmail2Zip' from project 'Winmail2Zip')
+    cd /Users/gorlandodb/Winmail2Zip
+    
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ Winmail2Zip (in target 'Winmail2Zip' from project 'Winmail2Zip')
+
+EmitSwiftModule normal arm64 (in target 'Winmail2Zip' from project 'Winmail2Zip')
+    cd /Users/gorlandodb/Winmail2Zip
+    
+
+SwiftCompile normal arm64 Compiling\ ConversionInfoView.swift,\ FilesView.swift,\ HelpView.swift,\ HistoryView.swift,\ MainView.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Conversion/ConversionInfoView.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Files/FilesView.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Help/HelpView.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/History/HistoryView.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Main/MainView.swift (in target 'Winmail2Zip' from project 'Winmail2Zip')
+
+SwiftCompile normal arm64 /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Conversion/ConversionInfoView.swift (in target 'Winmail2Zip' from project 'Winmail2Zip')
+    cd /Users/gorlandodb/Winmail2Zip
+    
+
+SwiftCompile normal arm64 /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Files/FilesView.swift (in target 'Winmail2Zip' from project 'Winmail2Zip')
+    cd /Users/gorlandodb/Winmail2Zip
+    
+
+SwiftCompile normal arm64 /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Help/HelpView.swift (in target 'Winmail2Zip' from project 'Winmail2Zip')
+    cd /Users/gorlandodb/Winmail2Zip
+    
+
+SwiftCompile normal arm64 /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/History/HistoryView.swift (in target 'Winmail2Zip' from project 'Winmail2Zip')
+    cd /Users/gorlandodb/Winmail2Zip
+    
+
+SwiftCompile normal arm64 /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Main/MainView.swift (in target 'Winmail2Zip' from project 'Winmail2Zip')
+    cd /Users/gorlandodb/Winmail2Zip
+    
+
+SwiftCompile normal arm64 Compiling\ HistoryView-iOS.swift,\ MainView-iOS.swift,\ MainView-iPadOS.swift,\ SettingsView-iOS.swift,\ DragAndDropHandler-macOS.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/HistoryView-iOS.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/MainView-iOS.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/MainView-iPadOS.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/SettingsView-iOS.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/macOS/Handlers/DragAndDropHandler-macOS.swift (in target 'Winmail2Zip' from project 'Winmail2Zip')
+
+SwiftCompile normal arm64 /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/HistoryView-iOS.swift (in target 'Winmail2Zip' from project 'Winmail2Zip')
+    cd /Users/gorlandodb/Winmail2Zip
+    
+
+SwiftCompile normal arm64 /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/MainView-iOS.swift (in target 'Winmail2Zip' from project 'Winmail2Zip')
+    cd /Users/gorlandodb/Winmail2Zip
+    
+
+SwiftCompile normal arm64 /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/MainView-iPadOS.swift (in target 'Winmail2Zip' from project 'Winmail2Zip')
+    cd /Users/gorlandodb/Winmail2Zip
+    
+
+SwiftCompile normal arm64 /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/SettingsView-iOS.swift (in target 'Winmail2Zip' from project 'Winmail2Zip')
+    cd /Users/gorlandodb/Winmail2Zip
+    
+
+SwiftCompile normal arm64 /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/macOS/Handlers/DragAndDropHandler-macOS.swift (in target 'Winmail2Zip' from project 'Winmail2Zip')
+    cd /Users/gorlandodb/Winmail2Zip
+    
+
+SwiftCompile normal arm64 Compiling\ BaseSettingsViewModel.swift,\ DragAndDropHandler-iOS.swift,\ ConversionService-iOS.swift,\ MainViewModel-iOS.swift,\ FilesView-iOS.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Core/ViewModels/BaseSettingsViewModel.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Handlers/DragAndDropHandler-iOS.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Services/ConversionService-iOS.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/ViewModels/MainViewModel-iOS.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/FilesView-iOS.swift (in target 'Winmail2Zip' from project 'Winmail2Zip')
+Failed frontend command:
+/Applications/Xcode-beta.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swift-frontend -frontend -c /Users/gorlandodb/Winmail2Zip/Winmail2Zip/App/ContentView.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/App/Winmail2ZipApp.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Core/Factories/ServiceFactory.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Core/Factories/ViewFactory.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Core/Factories/ViewModelFactory.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Core/Handlers/DefaultDragAndDropHandler.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Core/Models/ConversionInfo.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Core/Models/ConversionRecord.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Core/Models/ConversionResult.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Core/Models/ConversionSettings.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Core/Models/ConversionStatus.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Core/Models/FileInfo.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Core/Models/FileItem.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Core/Models/FileManager.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Core/Models/HistoryManager.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Core/Models/NotificationSettings.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Core/Models/SwiftDataModels.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Core/Models/VersionManager.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Core/Protocols/ConversionServiceProtocol.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Core/Protocols/DragAndDropHandler.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Core/Protocols/FileServiceProtocol.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Core/Protocols/MainViewModelProtocol.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Core/Protocols/NotificationServiceProtocol.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Core/Services/BaseConversionService.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Core/Services/BaseFileService.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Core/Services/BaseNotificationService.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Core/Utils/AppConstants.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Core/ViewModels/BaseFilesViewModel.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Core/ViewModels/BaseHistoryViewModel.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Core/ViewModels/BaseMainViewModel.swift -primary-file /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Core/ViewModels/BaseSettingsViewModel.swift -primary-file /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Handlers/DragAndDropHandler-iOS.swift -primary-file /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Services/ConversionService-iOS.swift -primary-file /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/ViewModels/MainViewModel-iOS.swift -primary-file /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/FilesView-iOS.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/HistoryView-iOS.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/MainView-iOS.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/MainView-iPadOS.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/SettingsView-iOS.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/macOS/Handlers/DragAndDropHandler-macOS.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/macOS/Services/ConversionService-macOS.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/macOS/ViewModels/MainViewModel-macOS.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/macOS/Views/FilesView-macOS.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/macOS/Views/HistoryView-macOS.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/macOS/Views/MainView-macOS.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/macOS/Views/SettingsView-macOS.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Services/ConversionService.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Services/FileManagerService.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Services/FileService.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Services/HybridConversionService.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Services/LocalizationService.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Services/NetworkService.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Services/OfflineConversionService.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Services/PersistenceService.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Services/StoreKitService.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Services/SystemStatusService.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/ViewModels/MainViewModel.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/ViewModels/SettingsViewModel.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/ViewModels/SharedViewModel.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Conversion/ConversionInfoView.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Files/FilesView.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Help/HelpView.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/History/HistoryView.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Main/MainView.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Main/NavigationItems.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Privacy/PrivacyView.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Settings/SettingsView.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Shared/AppHeaderView.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Shared/CustomButton.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Shared/FileDropZone.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Shared/FileSelectionArea.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Shared/LanguageSelectorView.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Shared/ProgressBar.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Shared/StatusIndicator.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Shared/SystemStatusView.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Shared/ThemeToggleView.swift /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Intermediates.noindex/Winmail2Zip.build/Debug/Winmail2Zip.build/DerivedSources/GeneratedAssetSymbols.swift -supplementary-output-file-map /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Intermediates.noindex/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/supplementaryOutputs-1 -emit-localized-strings -emit-localized-strings-path /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Intermediates.noindex/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64 -target arm64-apple-macos26.0 -module-can-import-version AppKit 2681.1 2681.1.0 -module-can-import-version DeveloperToolsSupport 23.0.4 23.0.4 -module-can-import-version SwiftUI 7.0.83.1 7.0.83 -load-resolved-plugin /Applications/Xcode-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libFoundationMacros.dylib\#/Applications/Xcode-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#FoundationMacros -load-resolved-plugin /Applications/Xcode-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libObservationMacros.dylib\#/Applications/Xcode-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#ObservationMacros -load-resolved-plugin /Applications/Xcode-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libPreviewsMacros.dylib\#/Applications/Xcode-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#PreviewsMacros -load-resolved-plugin /Applications/Xcode-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libSwiftDataMacros.dylib\#/Applications/Xcode-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#SwiftDataMacros -load-resolved-plugin /Applications/Xcode-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libSwiftMacros.dylib\#/Applications/Xcode-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#SwiftMacros -load-resolved-plugin /Applications/Xcode-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libSwiftUIMacros.dylib\#/Applications/Xcode-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#SwiftUIMacros -disable-implicit-swift-modules -Xcc -fno-implicit-modules -Xcc -fno-implicit-module-maps -explicit-swift-module-map-file /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Intermediates.noindex/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/Winmail2Zip-dependencies-1.json -Xllvm -aarch64-use-tbi -enable-objc-interop -stack-check -sdk /Applications/Xcode-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.sdk -I /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Products/Debug -F /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Products/Debug/PackageFrameworks -F /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Products/Debug/PackageFrameworks -F /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Products/Debug -no-color-diagnostics -Xcc -fno-color-diagnostics -enable-testing -g -debug-info-format\=dwarf -dwarf-version\=5 -module-cache-path /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -profile-generate -profile-coverage-mapping -swift-version 5 -enforce-exclusivity\=checked -Onone -D DEBUG -serialize-debugging-options -const-gather-protocols-file /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Intermediates.noindex/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/Winmail2Zip_const_extract_protocols.json -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -default-isolation\=MainActor -empty-abi-descriptor -validate-clang-modules-once -clang-build-session-file /Users/gorlandodb/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -working-directory -Xcc /Users/gorlandodb/Winmail2Zip -enable-anonymous-context-mangled-names -file-compilation-dir /Users/gorlandodb/Winmail2Zip -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -Xcc -ivfsstatcache -Xcc /Users/gorlandodb/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/macosx26.0-25A5327f-5d9328ff1a6613a11d359de947506b52.sdkstatcache -Xcc -I/Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Intermediates.noindex/Winmail2Zip.build/Debug/Winmail2Zip.build/swift-overrides.hmap -Xcc -iquote -Xcc /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Intermediates.noindex/Winmail2Zip.build/Debug/Winmail2Zip.build/Winmail2Zip-generated-files.hmap -Xcc -I/Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Intermediates.noindex/Winmail2Zip.build/Debug/Winmail2Zip.build/Winmail2Zip-own-target-headers.hmap -Xcc -I/Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Intermediates.noindex/Winmail2Zip.build/Debug/Winmail2Zip.build/Winmail2Zip-all-non-framework-target-headers.hmap -Xcc -ivfsoverlay -Xcc /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Intermediates.noindex/Winmail2Zip.build/Debug/Winmail2Zip-b6132a4f81ffe5b98e83327f89ccb5b3-VFS/all-product-headers.yaml -Xcc -iquote -Xcc /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Intermediates.noindex/Winmail2Zip.build/Debug/Winmail2Zip.build/Winmail2Zip-project-headers.hmap -Xcc -I/Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Products/Debug/include -Xcc -I/Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Intermediates.noindex/Winmail2Zip.build/Debug/Winmail2Zip.build/DerivedSources-normal/arm64 -Xcc -I/Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Intermediates.noindex/Winmail2Zip.build/Debug/Winmail2Zip.build/DerivedSources/arm64 -Xcc -I/Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Intermediates.noindex/Winmail2Zip.build/Debug/Winmail2Zip.build/DerivedSources -Xcc -DDEBUG\=1 -no-auto-bridging-header-chaining -module-name Winmail2Zip -frontend-parseable-output -disable-clang-spi -target-sdk-version 26.0 -target-sdk-name macosx26.0 -clang-target arm64-apple-macos26.0 -in-process-plugin-server-path /Applications/Xcode-beta.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/libSwiftInProcPluginServer.dylib -o /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Intermediates.noindex/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/BaseSettingsViewModel.o -o /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Intermediates.noindex/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/DragAndDropHandler-iOS.o -o /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Intermediates.noindex/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/ConversionService-iOS.o -o /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Intermediates.noindex/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/MainViewModel-iOS.o -o /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Build/Intermediates.noindex/Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/FilesView-iOS.o -index-unit-output-path /Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/BaseSettingsViewModel.o -index-unit-output-path /Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/DragAndDropHandler-iOS.o -index-unit-output-path /Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/ConversionService-iOS.o -index-unit-output-path /Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/MainViewModel-iOS.o -index-unit-output-path /Winmail2Zip.build/Debug/Winmail2Zip.build/Objects-normal/arm64/FilesView-iOS.o -index-store-path /Users/gorlandodb/Library/Developer/Xcode/DerivedData/Winmail2Zip-gkzsjfjhkifhfbhiuocbyhavcycb/Index.noindex/DataStore -index-system-modules
+
+SwiftCompile normal arm64 /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Core/ViewModels/BaseSettingsViewModel.swift (in target 'Winmail2Zip' from project 'Winmail2Zip')
+    cd /Users/gorlandodb/Winmail2Zip
+    
+
+SwiftCompile normal arm64 /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Handlers/DragAndDropHandler-iOS.swift (in target 'Winmail2Zip' from project 'Winmail2Zip')
+    cd /Users/gorlandodb/Winmail2Zip
+    
+
+SwiftCompile normal arm64 /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Services/ConversionService-iOS.swift (in target 'Winmail2Zip' from project 'Winmail2Zip')
+    cd /Users/gorlandodb/Winmail2Zip
+    
+
+SwiftCompile normal arm64 /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/ViewModels/MainViewModel-iOS.swift (in target 'Winmail2Zip' from project 'Winmail2Zip')
+    cd /Users/gorlandodb/Winmail2Zip
+    
+
+SwiftCompile normal arm64 /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/FilesView-iOS.swift (in target 'Winmail2Zip' from project 'Winmail2Zip')
+    cd /Users/gorlandodb/Winmail2Zip
+    
+/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/FilesView-iOS.swift:205:28: error: instance member 'secondary' cannot be used on type 'Color.Resolved'
+        .background(Color(.secondary.opacity(0.1)))
+                          ~^~~~~~~~~
+/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/FilesView-iOS.swift:205:21: error: no exact matches in call to initializer 
+        .background(Color(.secondary.opacity(0.1)))
+                    ^
+/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/FilesView-iOS.swift:205:21: note: found candidate with type '(some ShapeStyle) -> Color'
+        .background(Color(.secondary.opacity(0.1)))
+                    ^
+/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/FilesView-iOS.swift:205:21: note: found candidate with type '(Color.Resolved) -> Color'
+        .background(Color(.secondary.opacity(0.1)))
+                    ^
+/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/FilesView-iOS.swift:205:21: note: found candidate with type '(Color.ResolvedHDR) -> Color'
+        .background(Color(.secondary.opacity(0.1)))
+                    ^
+/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/FilesView-iOS.swift:287:21: error: no exact matches in call to initializer 
+        .background(Color(.secondary.opacity(0.05)))
+                    ^
+/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/FilesView-iOS.swift:287:21: note: found candidate with type '(some ShapeStyle) -> Color'
+        .background(Color(.secondary.opacity(0.05)))
+                    ^
+/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/FilesView-iOS.swift:287:21: note: found candidate with type '(Color.Resolved) -> Color'
+        .background(Color(.secondary.opacity(0.05)))
+                    ^
+/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/FilesView-iOS.swift:287:21: note: found candidate with type '(Color.ResolvedHDR) -> Color'
+        .background(Color(.secondary.opacity(0.05)))
+                    ^
+/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/FilesView-iOS.swift:244:41: error: no exact matches in call to initializer 
+                            .background(Color(.secondary.opacity(0.1)))
+                                        ^
+/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/FilesView-iOS.swift:244:41: note: found candidate with type '(some ShapeStyle) -> Color'
+                            .background(Color(.secondary.opacity(0.1)))
+                                        ^
+/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/FilesView-iOS.swift:244:41: note: found candidate with type '(Color.Resolved) -> Color'
+                            .background(Color(.secondary.opacity(0.1)))
+                                        ^
+/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/FilesView-iOS.swift:244:41: note: found candidate with type '(Color.ResolvedHDR) -> Color'
+                            .background(Color(.secondary.opacity(0.1)))
+                                        ^
+/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/FilesView-iOS.swift:287:28: error: instance member 'secondary' cannot be used on type 'Color.Resolved'
+        .background(Color(.secondary.opacity(0.05)))
+                          ~^~~~~~~~~
+/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/FilesView-iOS.swift:244:48: error: instance member 'secondary' cannot be used on type 'Color.Resolved'
+                            .background(Color(.secondary.opacity(0.1)))
+                                              ~^~~~~~~~~
+/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/FilesView-iOS.swift:310:21: error: no exact matches in call to initializer 
+        .background(Color(.secondary.opacity(0.05)))
+                    ^
+/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/FilesView-iOS.swift:310:21: note: found candidate with type '(some ShapeStyle) -> Color'
+        .background(Color(.secondary.opacity(0.05)))
+                    ^
+/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/FilesView-iOS.swift:310:21: note: found candidate with type '(Color.Resolved) -> Color'
+        .background(Color(.secondary.opacity(0.05)))
+                    ^
+/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/FilesView-iOS.swift:310:21: note: found candidate with type '(Color.ResolvedHDR) -> Color'
+        .background(Color(.secondary.opacity(0.05)))
+                    ^
+/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/FilesView-iOS.swift:310:28: error: instance member 'secondary' cannot be used on type 'Color.Resolved'
+        .background(Color(.secondary.opacity(0.05)))
+                          ~^~~~~~~~~
+/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/FilesView-iOS.swift:540:29: error: no exact matches in call to initializer 
+                .background(Color(.secondary.opacity(0.1)))
+                            ^
+/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/FilesView-iOS.swift:540:29: note: found candidate with type '(some ShapeStyle) -> Color'
+                .background(Color(.secondary.opacity(0.1)))
+                            ^
+/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/FilesView-iOS.swift:540:29: note: found candidate with type '(Color.Resolved) -> Color'
+                .background(Color(.secondary.opacity(0.1)))
+                            ^
+/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/FilesView-iOS.swift:540:29: note: found candidate with type '(Color.ResolvedHDR) -> Color'
+                .background(Color(.secondary.opacity(0.1)))
+                            ^
+/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/FilesView-iOS.swift:598:21: error: no exact matches in call to initializer 
+        .background(Color(.secondary.opacity(0.1)))
+                    ^
+/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/FilesView-iOS.swift:598:21: note: found candidate with type '(some ShapeStyle) -> Color'
+        .background(Color(.secondary.opacity(0.1)))
+                    ^
+/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/FilesView-iOS.swift:598:21: note: found candidate with type '(Color.Resolved) -> Color'
+        .background(Color(.secondary.opacity(0.1)))
+                    ^
+/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/FilesView-iOS.swift:598:21: note: found candidate with type '(Color.ResolvedHDR) -> Color'
+        .background(Color(.secondary.opacity(0.1)))
+                    ^
+/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/FilesView-iOS.swift:598:28: error: instance member 'secondary' cannot be used on type 'Color.Resolved'
+        .background(Color(.secondary.opacity(0.1)))
+                          ~^~~~~~~~~
+/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/FilesView-iOS.swift:540:36: error: instance member 'secondary' cannot be used on type 'Color.Resolved'
+                .background(Color(.secondary.opacity(0.1)))
+                                  ~^~~~~~~~~
+/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/FilesView-iOS.swift:616:29: error: no exact matches in call to initializer 
+                .background(Color(.secondary.opacity(0.1)))
+                            ^
+/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/FilesView-iOS.swift:616:29: note: found candidate with type '(some ShapeStyle) -> Color'
+                .background(Color(.secondary.opacity(0.1)))
+                            ^
+/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/FilesView-iOS.swift:616:29: note: found candidate with type '(Color.Resolved) -> Color'
+                .background(Color(.secondary.opacity(0.1)))
+                            ^
+/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/FilesView-iOS.swift:616:29: note: found candidate with type '(Color.ResolvedHDR) -> Color'
+                .background(Color(.secondary.opacity(0.1)))
+                            ^
+/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/FilesView-iOS.swift:639:21: error: no exact matches in call to initializer 
+        .background(Color(.secondary.opacity(0.1)))
+                    ^
+/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/FilesView-iOS.swift:639:21: note: found candidate with type '(some ShapeStyle) -> Color'
+        .background(Color(.secondary.opacity(0.1)))
+                    ^
+/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/FilesView-iOS.swift:639:21: note: found candidate with type '(Color.Resolved) -> Color'
+        .background(Color(.secondary.opacity(0.1)))
+                    ^
+/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/FilesView-iOS.swift:639:21: note: found candidate with type '(Color.ResolvedHDR) -> Color'
+        .background(Color(.secondary.opacity(0.1)))
+                    ^
+/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/FilesView-iOS.swift:616:36: error: instance member 'secondary' cannot be used on type 'Color.Resolved'
+                .background(Color(.secondary.opacity(0.1)))
+                                  ~^~~~~~~~~
+/Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/FilesView-iOS.swift:639:28: error: instance member 'secondary' cannot be used on type 'Color.Resolved'
+        .background(Color(.secondary.opacity(0.1)))
+                          ~^~~~~~~~~
+
+SwiftCompile normal arm64 Compiling\ ConversionService-macOS.swift,\ MainViewModel-macOS.swift,\ FilesView-macOS.swift,\ HistoryView-macOS.swift,\ MainView-macOS.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/macOS/Services/ConversionService-macOS.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/macOS/ViewModels/MainViewModel-macOS.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/macOS/Views/FilesView-macOS.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/macOS/Views/HistoryView-macOS.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/macOS/Views/MainView-macOS.swift (in target 'Winmail2Zip' from project 'Winmail2Zip')
+
+SwiftCompile normal arm64 /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/macOS/Services/ConversionService-macOS.swift (in target 'Winmail2Zip' from project 'Winmail2Zip')
+    cd /Users/gorlandodb/Winmail2Zip
+    
+
+SwiftCompile normal arm64 /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/macOS/ViewModels/MainViewModel-macOS.swift (in target 'Winmail2Zip' from project 'Winmail2Zip')
+    cd /Users/gorlandodb/Winmail2Zip
+    
+
+SwiftCompile normal arm64 /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/macOS/Views/FilesView-macOS.swift (in target 'Winmail2Zip' from project 'Winmail2Zip')
+    cd /Users/gorlandodb/Winmail2Zip
+    
+
+SwiftCompile normal arm64 /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/macOS/Views/HistoryView-macOS.swift (in target 'Winmail2Zip' from project 'Winmail2Zip')
+    cd /Users/gorlandodb/Winmail2Zip
+    
+
+SwiftCompile normal arm64 /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/macOS/Views/MainView-macOS.swift (in target 'Winmail2Zip' from project 'Winmail2Zip')
+    cd /Users/gorlandodb/Winmail2Zip
+    
+
+SwiftCompile normal arm64 Compiling\ NavigationItems.swift,\ PrivacyView.swift,\ SettingsView.swift,\ AppHeaderView.swift,\ CustomButton.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Main/NavigationItems.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Privacy/PrivacyView.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Settings/SettingsView.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Shared/AppHeaderView.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Shared/CustomButton.swift (in target 'Winmail2Zip' from project 'Winmail2Zip')
+
+SwiftCompile normal arm64 /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Main/NavigationItems.swift (in target 'Winmail2Zip' from project 'Winmail2Zip')
+    cd /Users/gorlandodb/Winmail2Zip
+    
+
+SwiftCompile normal arm64 /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Privacy/PrivacyView.swift (in target 'Winmail2Zip' from project 'Winmail2Zip')
+    cd /Users/gorlandodb/Winmail2Zip
+    
+
+SwiftCompile normal arm64 /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Settings/SettingsView.swift (in target 'Winmail2Zip' from project 'Winmail2Zip')
+    cd /Users/gorlandodb/Winmail2Zip
+    
+
+SwiftCompile normal arm64 /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Shared/AppHeaderView.swift (in target 'Winmail2Zip' from project 'Winmail2Zip')
+    cd /Users/gorlandodb/Winmail2Zip
+    
+
+SwiftCompile normal arm64 /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Shared/CustomButton.swift (in target 'Winmail2Zip' from project 'Winmail2Zip')
+    cd /Users/gorlandodb/Winmail2Zip
+    
+
+SwiftCompile normal arm64 Compiling\ FileDropZone.swift,\ FileSelectionArea.swift,\ LanguageSelectorView.swift,\ ProgressBar.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Shared/FileDropZone.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Shared/FileSelectionArea.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Shared/LanguageSelectorView.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Views/Shared/ProgressBar.swift (in target 'Winmail2Zip' from project 'Winmail2Zip')
+
+** BUILD FAILED **
+
+
+The following build commands failed:
+	SwiftCompile normal arm64 Compiling\ BaseSettingsViewModel.swift,\ DragAndDropHandler-iOS.swift,\ ConversionService-iOS.swift,\ MainViewModel-iOS.swift,\ FilesView-iOS.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Core/ViewModels/BaseSettingsViewModel.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Handlers/DragAndDropHandler-iOS.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Services/ConversionService-iOS.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/ViewModels/MainViewModel-iOS.swift /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/FilesView-iOS.swift (in target 'Winmail2Zip' from project 'Winmail2Zip')
+	SwiftCompile normal arm64 /Users/gorlandodb/Winmail2Zip/Winmail2Zip/Platform/iOS/Views/FilesView-iOS.swift (in target 'Winmail2Zip' from project 'Winmail2Zip')
+	Building project Winmail2Zip with scheme Winmail2Zip and configuration Debug
+(3 failures)
